@@ -1,0 +1,58 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 0 16px;
+  color: #222;
+}
+
+button {
+  padding: 8px 16px;
+  margin: 4px 4px 4px 0;
+  border: none;
+  border-radius: 5px;
+  background: #2f6fed;
+  color: #fff;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  background: #1f55c4;
+}
+
+input {
+  padding: 8px;
+  margin: 4px 0 10px 0;
+  width: 100%;
+  max-width: 320px;
+  box-sizing: border-box;
+  font-size: 15px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+}
+
+body { max-width: 900px; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+
+th { background: #f0f0f0; }
+
+.delete-btn { background: #d93025; }
+.delete-btn:hover { background: #b3261e; }
+
+.error { color: red; }
+.success { color: green; font-weight: bold; }
